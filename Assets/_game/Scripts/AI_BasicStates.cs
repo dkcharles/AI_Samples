@@ -151,7 +151,7 @@ public class AI_BasicStates : MonoBehaviour
         Vector3 randomDirection = Random.insideUnitSphere * patrolRadius;
         randomDirection += transform.position;
 
-        // Find the closest point on the NavMesh to our random position
+        // Find the closest point on the NavMesh to our generated random position
         if (NavMesh.SamplePosition(randomDirection, out NavMeshHit hit, patrolRadius, NavMesh.AllAreas))
         {
             patrolTarget = hit.position;
